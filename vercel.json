@@ -1,0 +1,22 @@
+{
+    "buildCommand": "npm run build",
+    "outputDirectory": "dist",
+    "installCommand": "npm install",
+    "framework": "vite",
+    "cleanUrls": true,
+    "headers": [
+        {
+            "source": "/(.*)",
+            "headers": [
+                {
+                    "key": "Referrer-Policy",
+                    "value": "strict-origin-when-cross-origin"
+                },
+                {
+                    "key": "Content-Security-Policy",
+                    "value": "default-src 'self'; connect-src https://jvnpiowutnnhdqqycrbs.supabase.co https://*.supabase.co; img-src 'self' data:; script-src 'self'; style-src 'self' 'unsafe-inline'"
+                }
+            ]
+        }
+    ]
+}
